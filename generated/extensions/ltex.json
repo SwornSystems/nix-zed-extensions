@@ -1,13 +1,13 @@
 {
   "name": "ltex",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "src": {
     "url": "https://github.com/vitallium/zed-ltex",
-    "rev": "156291bd61e3dfa2c238d2e664387282eac21fb1",
-    "date": "2025-12-01T21:00:15+01:00",
-    "path": "/nix/store/3sc3vkb5mwhxcbyg7g9hzyl4sj0da208-zed-ltex-156291b",
-    "sha256": "18xy2jia4aphaa9s9nsmrc8h45wjhq4ghz4qs7qnl85dd06ikmfr",
-    "hash": "sha256-2dUZDWitIGrx0Zh8+AiGkhcCEctV26STUvAqoqIUvqM=",
+    "rev": "92c90420ecf3452c7306de8ca50205df79381214",
+    "date": "2026-11-25T20:52:29+01:00",
+    "path": "/nix/store/vjakpnvifhv8r4qy5bm9jdq7qsmfpv7j-zed-ltex-92c9042",
+    "sha256": "0jx7g3qz7khg3f1d3zgsp01wddrk6h65wgxs3mh84lbfd4c70rrz",
+    "hash": "sha256-P2dwGGluUYJgHbo/Xgw0M7fGA7j6/dGCGw/O8/F4p0s=",
     "fetchLFS": false,
     "fetchSubmodules": false,
     "deepClone": false,
@@ -17,5 +17,5 @@
   "grammars": [],
   "kind": "rust",
   "cargoRoot": null,
-  "cargoHash": "sha256-1jdJkkcOuEo8T/DrHbK9IRvPfORAymzIXy1YbqmKqM0="
+  "cargoHash": "sha256-QtXs9GP+sg4ubxnY94mR1OYZhMHDAWK7sdphg3OayDc="
 }

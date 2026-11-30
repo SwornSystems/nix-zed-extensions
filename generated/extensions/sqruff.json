@@ -1,0 +1,21 @@
+{
+  "name": "sqruff",
+  "version": "0.2.0",
+  "src": {
+    "url": "https://github.com/quarylabs/sqruff",
+    "rev": "66d74c05502602e989c0e8c5bdc3765eeff6dd83",
+    "date": "2026-11-24T08:03:25Z",
+    "path": "/nix/store/ahkzm0hiayx6lw05si5gmxccjri654h7-sqruff-66d74c0",
+    "sha256": "12zfsw44bclzs4d2a9mqz0l95vahgcg7h6j6rmp35dcc6vssmh95",
+    "hash": "sha256-JcGq9TaMtTJuzUYaeB57UO2SKPi4JiUa0Z+yRQjX7os=",
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "deepClone": false,
+    "leaveDotGit": false
+  },
+  "extensionRoot": "editors/zed",
+  "grammars": [],
+  "kind": "rust",
+  "cargoRoot": null,
+  "cargoHash": "sha256-CSsAlVT5ZjzN1mt2/5/TTwH5MUd2wzOLIQ53ER0U5PA="
+}

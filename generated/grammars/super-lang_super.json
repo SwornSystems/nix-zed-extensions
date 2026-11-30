@@ -1,0 +1,18 @@
+{
+  "id": "super-lang_super",
+  "name": "super",
+  "version": "b8c59a98fd8c51778723f44d06f1b7e6252e5803",
+  "src": {
+    "url": "https://github.com/super-ts/tree-sitter-super",
+    "rev": "b8c59a98fd8c51778723f44d06f1b7e6252e5803",
+    "date": "2026-11-26T20:21:11+01:00",
+    "path": "/nix/store/j5fka4rsly4sn7hvn61wk70hi8y0035p-tree-sitter-super-b8c59a9",
+    "sha256": "1wd8fmnk6ryz9hnf0962w7dbdlh0m2hizl9q9ikzkhv00z25r130",
+    "hash": "sha256-YIRcxAdgw/lnTDjRH6GoANK22uHCJOAsTN9nM211qPE=",
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "deepClone": false,
+    "leaveDotGit": false
+  },
+  "grammarRoot": null
+}

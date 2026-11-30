@@ -1,0 +1,23 @@
+{
+  "name": "super-lang",
+  "version": "0.1.0",
+  "src": {
+    "url": "https://github.com/super-ts/super-extension-zed",
+    "rev": "f9a5dab89033f482ecde47f98e6d9477dc14bd3f",
+    "date": "2026-11-26T22:07:51+01:00",
+    "path": "/nix/store/9sfn281yjn1lmv42mvblj36h8nzz6jjl-super-extension-zed-f9a5dab",
+    "sha256": "04jhli5cnyh95n3ym9dkrph12gwxn1yg46lrzbfwhajl7i58503g",
+    "hash": "sha256-b4CCSjxUKsjd+pka8nywnT8R4M2zpeqHLQl6y0qkUBI=",
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "deepClone": false,
+    "leaveDotGit": false
+  },
+  "extensionRoot": null,
+  "grammars": [
+    "super-lang_super"
+  ],
+  "kind": "rust",
+  "cargoRoot": null,
+  "cargoHash": "sha256-L7+MRqa5yzsxv7uU0g+8Lq3qVJgTlCCqDgD9RWoqmMw="
+}

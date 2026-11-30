@@ -1,13 +1,13 @@
 {
   "name": "bloc",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "src": {
     "url": "https://github.com/felangel/bloc",
-    "rev": "28b92e57ff84b4d0e1e6e1d041d442e50d40bdb1",
-    "date": "2026-03-04T22:56:30-06:00",
-    "path": "/nix/store/52v6h491r3nb3in1wzrwm4ig5k8ky8hf-bloc-28b92e5",
-    "sha256": "10wa7hsnqhigph8khff6612xp1spzn3jfdnnfawwqlqmk4qdcv7r",
-    "hash": "sha256-+WzWMJkVU8y5ctY2J4f9V4fbRTDGOTgRvC9CbDU8ioM=",
+    "rev": "1c0ab5726b5ee95b8b75a5b42f21fbaa67ab9810",
+    "date": "2026-11-24T00:19:16-06:00",
+    "path": "/nix/store/mn56gdqnvp6v0d7rs20mbs5d8l46q8mq-bloc-1c0ab57",
+    "sha256": "0rn0bfyc6sg07iy5ikj32482zpm0y55c186xjfvp7fjx6nxlyx8k",
+    "hash": "sha256-E3VPuzVdunO3k92gwErxoN4vEBFDzlh8POBpw7xbwGY=",
     "fetchLFS": false,
     "fetchSubmodules": false,
     "deepClone": false,
@@ -17,7 +17,7 @@
   "grammars": [],
   "kind": "rust",
   "cargoRoot": "extensions/zed",
-  "cargoHash": "sha256-HT6KKfrv7IBFRDMsqj7eo8BXagmYZ86QqrFTp7Ml9uo=",
+  "cargoHash": "sha256-htTdPb+Ne5W8MzKH4zbCyrUtC47nawpXQF78y578rkI=",
   "cargoLock": {
     "lockFile": "/generated/extensions/bloc.lock",
     "outputHashes": {}

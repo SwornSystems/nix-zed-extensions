@@ -1,0 +1,19 @@
+{
+  "name": "clearsight-theme",
+  "version": "0.1.0",
+  "src": {
+    "url": "https://github.com/tms-outsource/clearsight-vscode",
+    "rev": "1be556266843b2909b3312ebdf49d72aed18510e",
+    "date": "2026-11-26T14:53:07+02:00",
+    "path": "/nix/store/08njdhxc93a5f4577zf28djxn6x20wph-clearsight-vscode-1be5562",
+    "sha256": "17xbrwj8girk6d8cqhcahmx2v8y9zvls3r9srcj5141zzb9v1xbl",
+    "hash": "sha256-dPWw0/o/kFAkyzrloen+yaMteoWKQcxQMzPHhyTPq58=",
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "deepClone": false,
+    "leaveDotGit": false
+  },
+  "extensionRoot": "zed",
+  "grammars": [],
+  "kind": "plain"
+}
