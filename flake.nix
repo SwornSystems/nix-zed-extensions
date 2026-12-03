@@ -216,8 +216,16 @@
           name = "nix-zed-extensions-ci-sync-shell";
 
           buildInputs = with pkgs; [
-            # Sync
-            nix-zed-extensions
+            # Rust
+            cargo
+            rustc
+
+            # Fetch
+            fetch-cargo-vendor-util
+            nix-prefetch-git
+
+            # Git
+            git
 
             # Nushell
             nushell
