@@ -4,6 +4,7 @@ final: prev: {
   buildZedGrammar = prev.callPackage ../pkgs/buildZedGrammar { };
 
   nix-zed-extensions = prev.callPackage ../pkgs/nix-zed-extensions { };
+  zed-extension = prev.callPackage ../pkgs/zed-extension { };
 
   wasi-sdk = prev.callPackage ../pkgs/wasi-sdk { };
 
