@@ -12,7 +12,7 @@ def main [
         [catppuccin, [extension.toml], [themes]]
         [nix, [extension.toml extension.wasm], [grammars languages]]
         [aura-theme, [extension.toml], [themes]]
-        [html, [extension.toml extension.wasm], [grammars languages]]
+        [metal, [extension.toml extension.wasm], [grammars languages]]
         [deputy, [extension.toml extension.wasm], []]
     ]
 
