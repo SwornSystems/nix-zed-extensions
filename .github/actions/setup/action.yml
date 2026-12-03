@@ -8,6 +8,12 @@ inputs:
 runs:
   using: composite
   steps:
+    # NOTE: Needed for sandbox.
+    - name: Allow user namespaces
+      if: runner.os == 'Linux'
+      shell: bash
+      run: sudo sysctl --write kernel.apparmor_restrict_unprivileged_userns=0
+
     # NOTE: https://github.com/zizmorcore/zizmor/issues/2477
     - name: Install Nix
       uses: nixbuild/nix-quick-install-action@v36 # zizmor: ignore[unpinned-uses]
