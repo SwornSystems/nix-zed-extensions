@@ -4,15 +4,10 @@
 
   "dependencyDashboard": true,
   "dependencyDashboardApproval": true,
-  "enabledManagers": ["cargo", "github-actions", "nix"],
+  "enabledManagers": ["github-actions", "nix"],
 
   "minimumReleaseAge": "7 days",
   "internalChecksFilter": "strict",
-
-  // https://docs.renovatebot.com/modules/manager/cargo
-  "cargo": {
-    "enabled": true
-  },
 
   // https://docs.renovatebot.com/modules/manager/github-actions
   "github-actions": {

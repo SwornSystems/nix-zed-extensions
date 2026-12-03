@@ -40,13 +40,6 @@ def main []: nothing -> nothing {
     nix flake check
     nixfmt --check --width=120 ...$nix
     deadnix --fail ...$nix
-
-    # Rust
-    cargo fmt --all --check
-    cargo shear --locked
-    cargo deny check --deny warnings
-    cargo clippy --locked --all-targets
-    cargo build --locked --all-targets
 }
 
 def files [pattern: string]: nothing -> list<string> {

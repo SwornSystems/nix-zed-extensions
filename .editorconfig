@@ -12,6 +12,3 @@ trim_trailing_whitespace = true
 
 [*.nu]
 indent_size = 4
-
-[*.rs]
-indent_size = 4
