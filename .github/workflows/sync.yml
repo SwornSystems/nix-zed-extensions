@@ -29,6 +29,8 @@ jobs:
 
       - name: Setup
         uses: $/.github/actions/setup
+        with:
+          shell: ci-sync
 
       - name: Sync extensions
         run: ./scripts/sync.nu

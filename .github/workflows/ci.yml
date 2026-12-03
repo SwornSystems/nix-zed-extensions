@@ -31,6 +31,8 @@ jobs:
 
       - name: Setup
         uses: $/.github/actions/setup
+        with:
+          shell: ci-test
 
   checks:
     name: Checks
@@ -48,6 +50,7 @@ jobs:
       - name: Setup
         uses: $/.github/actions/setup
         with:
+          shell: ci-checks
           rust: "true"
 
       - name: Run checks
@@ -57,7 +60,7 @@ jobs:
 
   test:
     name: Test
-    needs: setup
+    needs: checks
     permissions:
       contents: read # checkout
     strategy:
@@ -100,6 +103,8 @@ jobs:
 
       - name: Setup
         uses: $/.github/actions/setup
+        with:
+          shell: ci-test
 
       - name: Test
         env:

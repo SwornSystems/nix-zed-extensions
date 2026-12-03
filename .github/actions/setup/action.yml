@@ -2,6 +2,8 @@ name: Setup
 description: Common setup steps
 
 inputs:
+  shell:
+    required: true
   rust:
     default: "false"
 
@@ -26,8 +28,8 @@ runs:
     - name: Cache Nix
       uses: nix-community/cache-nix-action@v7.0.2 # zizmor: ignore[unpinned-uses]
       with:
-        primary-key: nix-${{ runner.environment }}-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('**/flake.lock', '**/*.nix') }}
-        restore-prefixes-first-match: nix-${{ runner.environment }}-${{ runner.os }}-${{ runner.arch }}-
+        primary-key: nix-${{ inputs.shell }}-${{ runner.environment }}-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('**/flake.lock', '**/*.nix') }}${{ inputs.shell == 'ci-sync' && format('-{0}', hashFiles('Cargo.toml', 'Cargo.lock', 'src/**')) || '' }}
+        restore-prefixes-first-match: nix-${{ inputs.shell }}-${{ runner.environment }}-${{ runner.os }}-${{ runner.arch }}-
         gc-max-store-size: 1
 
     - name: Store Nix fingerprint
@@ -42,31 +44,30 @@ runs:
       uses: actions/cache@v6.1.0 # zizmor: ignore[unpinned-uses]
       with:
         path: ~/.cache/nix
-        key: eval-${{ runner.environment }}-${{ runner.os }}-${{ runner.arch }}-${{ steps.fingerprint.outputs.value }}
+        key: eval-${{ inputs.shell }}-${{ runner.environment }}-${{ runner.os }}-${{ runner.arch }}-${{ steps.fingerprint.outputs.value }}
         restore-keys: |
-          eval-${{ runner.environment }}-${{ runner.os }}-${{ runner.arch }}-
+          eval-${{ inputs.shell }}-${{ runner.environment }}-${{ runner.os }}-${{ runner.arch }}-
 
     - name: Populate Nix cache
       shell: bash
+      env:
+        SHELL_NAME: ${{ inputs.shell }}
       run: |
         SYSTEM=$(nix config show system)
 
-        SHELLS=$(nix flake show --json | jq --raw-output 'first(.devShells[]) | keys[] | select(startswith("ci"))')
-        for NAME in $SHELLS; do
-          # NOTE: `nix develop` doesn't populate evaluation cache fully.
-          # https://github.com/NixOS/nix/pull/15288
-          nix build \
-            --print-build-logs \
-            --profile "${RUNNER_TEMP}/${NAME}" \
-            --no-link \
-            ".#devShells.${SYSTEM}.${NAME}"
+        # NOTE: `nix develop` doesn't populate evaluation cache fully.
+        # https://github.com/NixOS/nix/pull/15288
+        nix build \
+          --print-build-logs \
+          --profile "${RUNNER_TEMP}/${SHELL_NAME}" \
+          --no-link \
+          ".#devShells.${SYSTEM}.${SHELL_NAME}"
 
-          # NOTE: This covers the second half of what `nix develop` uses.
-          nix print-dev-env \
-            --print-build-logs \
-            --profile "${RUNNER_TEMP}/${NAME}-env" \
-            ".#devShells.${SYSTEM}.${NAME}" > /dev/null
-        done
+        # NOTE: This covers the second half of what `nix develop` uses.
+        nix print-dev-env \
+          --print-build-logs \
+          --profile "${RUNNER_TEMP}/${SHELL_NAME}-env" \
+          ".#devShells.${SYSTEM}.${SHELL_NAME}" > /dev/null
 
         # NOTE: Prevent flake inputs from being garbage collected.
         # https://github.com/NixOS/nix/issues/6895

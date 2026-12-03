@@ -1,5 +1,5 @@
 #!/usr/bin/env nix
-#!nix develop .#ci --command nu
+#!nix develop ..#ci-sync --command nu
 
 # Sync the latest generated extensions.
 def main []: nothing -> nothing {
