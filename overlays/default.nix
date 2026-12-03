@@ -5,8 +5,6 @@ final: prev: {
 
   zed-extension = prev.callPackage ../pkgs/zed-extension { };
 
-  wasi-sdk = prev.callPackage ../pkgs/wasi-sdk { };
-
   # Allow pre-fetching cargoHash.
   # https://github.com/NixOS/nixpkgs/blob/master/pkgs/build-support/rust/fetch-cargo-vendor.nix
   # Prefer 'v2' script if exists.
@@ -45,7 +43,6 @@ final: prev: {
 
     buildZedGrammar {
       inherit (grammar) name version grammarRoot;
-
       src = fetchgit {
         inherit (grammar.src)
           url
@@ -62,6 +59,7 @@ final: prev: {
   zed-grammars = builtins.listToAttrs (
     map (
       filename:
+
       let
         id = prev.lib.removeSuffix ".json" filename;
         grammar = builtins.fromJSON (builtins.readFile (../generated/grammars + "/${filename}"));
@@ -87,7 +85,6 @@ final: prev: {
     (if extension.kind == "rust" then buildZedRustExtension else buildZedExtension) (
       {
         inherit (extension) name version extensionRoot;
-
         src = fetchgit {
           inherit (extension.src)
             url
@@ -126,6 +123,7 @@ final: prev: {
   zed-extensions = builtins.listToAttrs (
     map (
       filename:
+
       let
         extension = builtins.fromJSON (builtins.readFile (../generated/extensions + "/${filename}"));
       in

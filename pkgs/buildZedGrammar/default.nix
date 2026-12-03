@@ -1,12 +1,11 @@
 {
   lib,
-  stdenvNoCC,
-  wasi-sdk,
+  pkgsCross,
   ...
 }:
 
 lib.extendMkDerivation {
-  constructDrv = stdenvNoCC.mkDerivation;
+  constructDrv = pkgsCross.wasi32.stdenv.mkDerivation;
 
   excludeDrvArgNames = [
     "name"
@@ -28,14 +27,11 @@ lib.extendMkDerivation {
 
     let
       grammarDir = if grammarRoot == null then "." else grammarRoot;
+      exportSymbol = "tree_sitter_${lib.replaceStrings [ "-" ] [ "_" ] name}";
     in
     {
       pname = "zed-grammar-${name}";
       inherit src version;
-
-      nativeBuildInputs = [
-        wasi-sdk
-      ];
 
       buildPhase = ''
         runHook preBuild
@@ -47,11 +43,15 @@ lib.extendMkDerivation {
           SRC="$SRC src/scanner.c"
         fi
 
-        ${wasi-sdk}/bin/clang \
+        $CC \
           -fPIC \
           -shared \
           -Os \
-          -Wl,--export=tree_sitter_${name} \
+          -fvisibility=hidden \
+          -Wl,--export=${exportSymbol} \
+          -Wl,--allow-undefined \
+          -Wl,--no-entry \
+          -nostdlib \
           -o ${name}.wasm \
           -I src \
           $SRC
