@@ -63,11 +63,6 @@
         default = import ./modules/home-manager;
       };
 
-      # nix build .#<name>
-      packages = perSystemPkgs (pkgs: {
-        zed-extension = pkgs.zed-extension;
-      });
-
       legacyPackages = perSystemPkgs (pkgs: {
         zed-grammars = pkgs.zed-grammars;
         zed-extensions = pkgs.zed-extensions;
@@ -75,7 +70,7 @@
 
       devShells = perSystemPkgs (pkgs: {
         # nix develop
-        default = pkgs.mkShell {
+        default = pkgs.mkShellNoCC {
           name = "nix-zed-extensions-shell";
 
           env = {
@@ -90,9 +85,6 @@
             # Rust
             rustc
             cargo
-
-            # WASM
-            wasm-tools
 
             # Fetch
             fetch-cargo-vendor-util
@@ -133,7 +125,6 @@
             nu-lint
 
             # Nix
-            nix-update
             deadnix
             nixfmt
             nixd
