@@ -1,5 +1,5 @@
 #!/usr/bin/env nix
-#!nix develop .#ci --command nu
+#!nix develop ..#ci-checks --command nu
 
 # Run all linters and formatters.
 def main []: nothing -> nothing {

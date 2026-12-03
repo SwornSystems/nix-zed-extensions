@@ -151,9 +151,9 @@
           ];
         };
 
-        # nix develop .#ci
-        ci = pkgs.mkShell {
-          name = "nix-zed-extensions-ci-shell";
+        # nix develop .#ci-checks
+        ci-checks = pkgs.mkShell {
+          name = "nix-zed-extensions-ci-checks-shell";
 
           env = {
             # Vale
@@ -161,9 +161,6 @@
           };
 
           buildInputs = with pkgs; [
-            # Sync
-            nix-zed-extensions
-
             # Rust
             rustc
             cargo
@@ -171,12 +168,6 @@
             rustfmt
             cargo-deny
             cargo-shear
-
-            # WASM
-            wasm-tools
-
-            # CLI
-            tree
 
             # Git
             committed
@@ -203,6 +194,32 @@
             # Nix
             deadnix
             nixfmt
+          ];
+        };
+
+        # nix develop .#ci-test
+        ci-test = pkgs.mkShellNoCC {
+          name = "nix-zed-extensions-ci-test-shell";
+
+          buildInputs = with pkgs; [
+            # CLI
+            tree
+
+            # Nushell
+            nushell
+          ];
+        };
+
+        # nix develop .#ci-sync
+        ci-sync = pkgs.mkShellNoCC {
+          name = "nix-zed-extensions-ci-sync-shell";
+
+          buildInputs = with pkgs; [
+            # Sync
+            nix-zed-extensions
+
+            # Nushell
+            nushell
           ];
         };
       });
