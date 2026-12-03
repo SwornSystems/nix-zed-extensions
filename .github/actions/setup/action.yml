@@ -8,8 +8,9 @@ inputs:
 runs:
   using: composite
   steps:
+    # NOTE: https://github.com/zizmorcore/zizmor/issues/2477
     - name: Install Nix
-      uses: nixbuild/nix-quick-install-action@9f63be77f412a248c9d9a65a4c82cf066cdf8f0c # v35
+      uses: nixbuild/nix-quick-install-action@v36 # zizmor: ignore[unpinned-uses]
       with:
         # NOTE: Default `max-jobs` is 1.
         # https://github.com/NixOS/nix/pull/9039
@@ -17,7 +18,7 @@ runs:
           max-jobs = auto
 
     - name: Cache Nix
-      uses: nix-community/cache-nix-action@7df957e333c1e5da7721f60227dbba6d06080569 # v7.0.2
+      uses: nix-community/cache-nix-action@v7.0.2 # zizmor: ignore[unpinned-uses]
       with:
         primary-key: nix-${{ runner.environment }}-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('**/flake.lock', '**/*.nix') }}
         restore-prefixes-first-match: nix-${{ runner.environment }}-${{ runner.os }}-${{ runner.arch }}-
@@ -32,7 +33,7 @@ runs:
     # NOTE: Nix evaluation cache is stored out of band.
     # https://github.com/NixOS/nix/issues/5195
     - name: Cache Nix evaluation
-      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      uses: actions/cache@v6.1.0 # zizmor: ignore[unpinned-uses]
       with:
         path: ~/.cache/nix
         key: eval-${{ runner.environment }}-${{ runner.os }}-${{ runner.arch }}-${{ steps.fingerprint.outputs.value }}
@@ -79,7 +80,7 @@ runs:
 
     - name: Cache Rust
       if: inputs.rust == 'true'
-      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      uses: actions/cache@v6.1.0 # zizmor: ignore[unpinned-uses]
       with:
         path: |
           target
