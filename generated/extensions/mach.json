@@ -1,13 +1,13 @@
 {
   "name": "mach",
-  "version": "0.9.2",
+  "version": "0.11.0",
   "src": {
     "url": "https://github.com/briar-systems/mach-zed",
-    "rev": "32a479a8ed68403983505abf8b62256299f2598b",
-    "date": "2026-09-25T14:24:17-04:00",
-    "path": "/nix/store/h6rhcwdyns8n73p9m7hgaldkxz814z0s-mach-zed-32a479a",
-    "sha256": "0495z2q48pb7amgs9l3wdx56kqxnir3c6400lzs8assm8ap3h8in",
-    "hash": "sha256-NiI4rkJVa4X0pwAQw0aOtuNpSm980KRfVWddRLD4JRE=",
+    "rev": "2ddd823f41249f68dfbb1b4b759004b97ba02245",
+    "date": "2026-11-29T01:01:00-05:00",
+    "path": "/nix/store/yrh450yad06qh6sj69xl238x0ivqdrlb-mach-zed-2ddd823",
+    "sha256": "0l1rgfn4jyx7w4if7hdvdgqs2pfgkivc0zva74a7ms7c9qz6h633",
+    "hash": "sha256-YxhoPk7s6HoUOWp/wHacz12h8Wu7weMi4ad7Sax7OVA=",
     "fetchLFS": false,
     "fetchSubmodules": false,
     "deepClone": false,
@@ -19,7 +19,7 @@
   ],
   "kind": "rust",
   "cargoRoot": null,
-  "cargoHash": "sha256-Nd1y9jlXtlREMMNXt71xDQ6oAr919g3cc6A/hH+WWHA=",
+  "cargoHash": "sha256-ZDmmW5nB2MKVfbQVluT7A17T1d8L5IwQASMmq6erLvk=",
   "cargoLock": {
     "lockFile": "/generated/extensions/mach.lock",
     "outputHashes": {}

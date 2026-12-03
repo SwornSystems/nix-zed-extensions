@@ -1,13 +1,13 @@
 {
   "name": "prisma",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "src": {
     "url": "https://github.com/zed-extensions/prisma",
-    "rev": "153761b02be4eae40eb7fe8414f3e8421a41653f",
-    "date": "2026-07-31T20:12:04+02:00",
-    "path": "/nix/store/9fffqrn679mh6c41vfjk6yc1jkq22css-prisma-153761b",
-    "sha256": "1a7kcp6rqc3yz44sjkp767k359jc39xd4y7jmbzv7w1lvvc5cx47",
-    "hash": "sha256-h3RW2N408LP/qvJ40noaTKYy5jHnTqkJ+X4wnM1l86g=",
+    "rev": "4042ab27b6a084dc24fa2edd15e02f7c3d2a7f16",
+    "date": "2026-09-11T23:33:49+02:00",
+    "path": "/nix/store/pajs7ylpznkc0yqiifq4y6cb69g6b38j-prisma-4042ab2",
+    "sha256": "08i2pqcmdi3xqq7fsrhc7v0mgbccx1pm1f0w88ly9bg029687qia",
+    "hash": "sha256-KuKDTBLgreQpQhy4UG/ojK1XwT4MZu0Oxn3EVhm+IiI=",
     "fetchLFS": false,
     "fetchSubmodules": false,
     "deepClone": false,
@@ -19,5 +19,5 @@
   ],
   "kind": "rust",
   "cargoRoot": null,
-  "cargoHash": "sha256-0DnkoPP+6J73kmm+CwIDcsuQ79p9GG5ddIP7fgNZqO4="
+  "cargoHash": "sha256-I1+TUEDPEdpfI4dXi4ZdANBefo3tqLEhEJedy4dTlN8="
 }

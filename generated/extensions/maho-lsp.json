@@ -1,13 +1,13 @@
 {
   "name": "maho-lsp",
-  "version": "0.9.1",
+  "version": "0.10.0",
   "src": {
     "url": "https://github.com/MahoCommerce/zed",
-    "rev": "8b184ce8d00bfae31c375e5b415c7be4f0ba02f4",
-    "date": "2026-06-12T11:13:28+01:00",
-    "path": "/nix/store/dy92adll6hh89hqj2bip8pb4lbpzjx7c-zed-8b184ce",
-    "sha256": "00ps4ihcjqw72nw5n8gg69gd1iz3jw45qlgpr65cq7b0p3ajgyhx",
-    "hash": "sha256-Hfon1bhgHcyKyfdRXAiX48fQXjLvIVu4FYdjyWAk+gI=",
+    "rev": "8e7d140d365b11cfaf13471d20e2598df7ed6602",
+    "date": "2026-06-13T10:50:37+01:00",
+    "path": "/nix/store/f0d6dv09dmlj5n0kya952q2rb6wj1wka-zed-8e7d140",
+    "sha256": "101gqd9dy124ywa60hh3ai9rv95gbysh71l8dcasvrxlvhp66r4c",
+    "hash": "sha256-jGRjLty0560Va4iGA7Vfr6SdU1QDQmAU90QE31LDL4A=",
     "fetchLFS": false,
     "fetchSubmodules": false,
     "deepClone": false,
@@ -17,5 +17,5 @@
   "grammars": [],
   "kind": "rust",
   "cargoRoot": null,
-  "cargoHash": "sha256-88XdlxqC0hutO9UZSWfoHEZ5tnKnIu9vLhj0eGPslB8="
+  "cargoHash": "sha256-wUV8VqZzzWDQqbHr4BQy7O8f9QNnHTBqdanJ1+HQbJk="
 }

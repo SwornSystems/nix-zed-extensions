@@ -1,13 +1,13 @@
 {
   "name": "whim-lang",
-  "version": "0.8.0",
+  "version": "0.19.0",
   "src": {
     "url": "https://github.com/carthage-software/whim-zed",
-    "rev": "3c0e0ebbda166b915c72189870660328c3812551",
-    "date": "2026-09-14T07:16:46+01:00",
-    "path": "/nix/store/939c2k99gnvzr22jrcsp1i2qqk8y6ag6-whim-zed-3c0e0eb",
-    "sha256": "17f76c6ib7k75ninj720j7xbb67x9fb45zpa7jjzv2h7aj3f4kjn",
-    "hash": "sha256-Vk7ihlQHiv2lPOr+QpZL/Zi1+pFAHGmjLWeeFQ0zx50=",
+    "rev": "8d8505c04f056d2cac723519de9125ae06b7601b",
+    "date": "2026-10-06T06:04:38+01:00",
+    "path": "/nix/store/yl2kfa1s5lfxp1i6radla3mwxbf487p2-whim-zed-8d8505c",
+    "sha256": "1cnpj263i6ahcmfhs0374xfcsyhzq21cbkadxf46mc2ss2xamnmh",
+    "hash": "sha256-sNqqutBasGqI603NxYLAH3rNXCdnAA1dZVCZOIyQ17I=",
     "fetchLFS": false,
     "fetchSubmodules": false,
     "deepClone": false,
@@ -19,5 +19,5 @@
   ],
   "kind": "rust",
   "cargoRoot": null,
-  "cargoHash": "sha256-WgR2sUIQ8y/NSjFCLJtpCjTY5Fk3A5DkZaGgkxUEuvY="
+  "cargoHash": "sha256-45SXwg9pGxOrpGDKNeoEALRGrCrd5lqt62LEJHJGIP8="
 }

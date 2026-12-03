@@ -1,13 +1,13 @@
 {
   "name": "syntaqlite-lsp",
-  "version": "0.5.10",
+  "version": "0.14.0",
   "src": {
     "url": "https://github.com/LalitMaganti/syntaqlite",
-    "rev": "6f2cd0485db1d802de9840116489bf8ff8439b27",
-    "date": "2026-05-31T03:19:28+01:00",
-    "path": "/nix/store/cnqi6qcvfc4s3baifyq6175hk83bmpc8-syntaqlite-6f2cd04",
-    "sha256": "0zv7pn0h8zhp5xvx8q3dbvc5xwqvvqdhgkkw9630r08fa47pnihj",
-    "hash": "sha256-EkZ7D1EOgQyGSXzOBxveG/Ne2F5tYNR3Lxd+BIG9Z38=",
+    "rev": "60d08605484333101c6ac9c839ad1692fdc07f1d",
+    "date": "2026-11-05T15:19:03-08:00",
+    "path": "/nix/store/s0m6qbi651paxbiafzaf9hnf6lnp5yf9-syntaqlite-60d0860",
+    "sha256": "043ahz4vm8j0np0lcn8ly5lsx7cb1ki0zli5yx4zghj7hvnj8cfv",
+    "hash": "sha256-2zEk7YZHwvdJ9yXSD+IMi52uafEUWUbBtUCiusmHahA=",
     "fetchLFS": false,
     "fetchSubmodules": false,
     "deepClone": false,
@@ -17,7 +17,7 @@
   "grammars": [],
   "kind": "rust",
   "cargoRoot": "integrations/zed",
-  "cargoHash": "sha256-Ki3Rn8cFocd+TyZ+m3Q8qHijfB/s/s+nQaz1lN8nI6U=",
+  "cargoHash": "sha256-FMtNgoi4SvAbbHZdjBEuy660qvSQ6tTxWSbliH2w0Nw=",
   "cargoLock": {
     "lockFile": "/generated/extensions/syntaqlite-lsp.lock",
     "outputHashes": {}

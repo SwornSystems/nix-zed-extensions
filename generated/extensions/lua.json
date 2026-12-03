@@ -1,13 +1,13 @@
 {
   "name": "lua",
-  "version": "0.1.9",
+  "version": "0.1.11",
   "src": {
     "url": "https://github.com/zed-extensions/lua",
-    "rev": "1799663ef96865956ef84062f9f86173dce10cd3",
-    "date": "2026-03-20T12:33:49Z",
-    "path": "/nix/store/pja9x7ylfylw0rifmgqn5y5gmsfx8w2b-lua-1799663",
-    "sha256": "1ka7c2acgwq2c910qyy8p7bniw52k1ksg1k3iky4q1xaxfvn1733",
-    "hash": "sha256-Y5xgt+uqB0z8jGOGp2eYovBo17nIewxCYgLzx5RgR80=",
+    "rev": "ce3fde1f675b32ce2de032e32609aba18cbf8121",
+    "date": "2026-09-29T15:09:16+02:00",
+    "path": "/nix/store/kll9cc8l0p02hivxkki33x5155ridmf9-lua-ce3fde1",
+    "sha256": "0w3jdychqbp9ycjf1i192kc3x8jfqlkrbvli76hhk3n51xlbfhqp",
+    "hash": "sha256-F0O3aA/FjgmhOZHulSfFTqI+2BQpxOAk8+kuDJlvcnA=",
     "fetchLFS": false,
     "fetchSubmodules": false,
     "deepClone": false,
@@ -20,5 +20,5 @@
   ],
   "kind": "rust",
   "cargoRoot": null,
-  "cargoHash": "sha256-cQU72naDhYEF1Tl3wQhXVDSuIUiEIim2nfc4zSGfho4="
+  "cargoHash": "sha256-BuqXY26oTcTsuZQsRp0f+i83P1yC2uoulMH5cdF7FAQ="
 }

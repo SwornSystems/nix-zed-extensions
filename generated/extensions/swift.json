@@ -1,13 +1,13 @@
 {
   "name": "swift",
-  "version": "0.4.9",
+  "version": "0.4.11",
   "src": {
     "url": "https://github.com/samuser107/zed-swift-extension",
-    "rev": "4834a65dcd8a8d81ff4914289394e23e5eae0dc4",
-    "date": "2026-06-04T13:04:37+02:00",
-    "path": "/nix/store/yhaxyd33mi118aynixj32prbix6cavdc-zed-swift-extension-4834a65",
-    "sha256": "0y1sv02a2s2pv8x891rbpr1kmzx3qzldl7q8qbhk9k6l69hmk94r",
-    "hash": "sha256-maRZYTLUzDThwggf2ujHo/86Q74rh4Q62ldooQTYOng=",
+    "rev": "302c7978f1bc3d512960531ce11000ca333d5268",
+    "date": "2026-07-22T15:07:51+02:00",
+    "path": "/nix/store/zlnfml0jhbs0dkdrr1m31lnq5ivrrxjg-zed-swift-extension-302c797",
+    "sha256": "04rwxnsp0mdwy7pl25lzwcbw8x5gslgb9j1zrgjxh1mzrf8hyxf8",
+    "hash": "sha256-yHUPkcu/Btjlyz/ItB7Vr3TEF+OfFkHv8bxVcLXtPBM=",
     "fetchLFS": false,
     "fetchSubmodules": false,
     "deepClone": false,
@@ -19,5 +19,5 @@
   ],
   "kind": "rust",
   "cargoRoot": null,
-  "cargoHash": "sha256-pBqXTaxneIEsH/QOiaPnCU7IDWT/zKzpu6ZkCshZUlU="
+  "cargoHash": "sha256-8kiiEVkvSaj6Lmg2Mzr24IuyiyFJM9eh/TjzePwvJtA="
 }
