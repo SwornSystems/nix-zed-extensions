@@ -2,7 +2,7 @@
   lib,
   makeRustPlatform,
   rust-bin,
-  nix-zed-extensions,
+  zed-extension,
   ...
 }:
 
@@ -45,7 +45,7 @@ lib.extendMkDerivation {
 
     let
       extensionDir = if extensionRoot == null then (if cargoRoot == null then "." else cargoRoot) else extensionRoot;
-      grammarArgs = lib.concatMapStringsSep " " (grammar: "${grammar.name}:${grammar}") grammars;
+      grammarArgs = lib.concatMapStringsSep " " (grammar: "${grammar}") grammars;
     in
     {
       pname = "zed-extension-${name}";
@@ -56,7 +56,7 @@ lib.extendMkDerivation {
         ;
 
       nativeBuildInputs = [
-        nix-zed-extensions
+        zed-extension
       ]
       ++ nativeBuildInputs;
 
@@ -66,7 +66,7 @@ lib.extendMkDerivation {
         pushd ${extensionDir}
         cargo build --release --target wasm32-wasip2 --target-dir target ${lib.concatStringsSep " " cargoBuildFlags}
         mv target/wasm32-wasip2/release/*.wasm extension.wasm
-        nix-zed-extensions populate
+        zed-extension populate
         popd
 
         runHook postBuild
@@ -78,7 +78,7 @@ lib.extendMkDerivation {
         runHook preInstall
 
         pushd ${extensionDir}
-        nix-zed-extensions install $out ${grammarArgs}
+        zed-extension install $out ${grammarArgs}
         popd
 
         runHook postInstall

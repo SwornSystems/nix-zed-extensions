@@ -66,6 +66,7 @@
       # nix build .#<name>
       packages = perSystemPkgs (pkgs: {
         nix-zed-extensions = pkgs.nix-zed-extensions;
+        zed-extension = pkgs.zed-extension;
         wasi-sdk = pkgs.wasi-sdk;
       });
 
