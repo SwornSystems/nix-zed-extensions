@@ -37,6 +37,21 @@
       "language_servers": ["nixd", "nil"],
       "format_on_save": "on",
       "formatter": "language_server"
+    },
+
+    "YAML": {
+      "language_servers": ["yaml-language-server"],
+      "format_on_save": "off"
+    },
+
+    "JSON": {
+      "language_servers": ["json-language-server"],
+      "format_on_save": "off"
+    },
+
+    "JSONC": {
+      "language_servers": ["json-language-server"],
+      "format_on_save": "off"
     }
   },
 
@@ -123,6 +138,20 @@
     "nil": {
       "binary": {
         "path": "nil"
+      }
+    },
+
+    "yaml-language-server": {
+      "binary": {
+        "path": "yaml-language-server",
+        "arguments": ["--stdio"]
+      }
+    },
+
+    "json-language-server": {
+      "binary": {
+        "path": "vscode-json-language-server",
+        "arguments": ["--stdio"]
       }
     }
   }

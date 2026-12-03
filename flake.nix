@@ -115,7 +115,8 @@
             committed
 
             # GitHub
-            pinact
+            gh
+            gh-actions-lock
             zizmor
 
             # Spellchecking
@@ -129,6 +130,12 @@
 
             # TOML
             tombi
+
+            # YAML
+            yaml-language-server
+
+            # JSON
+            vscode-langservers-extracted
 
             # Nushell
             nushell
@@ -175,6 +182,7 @@
             committed
 
             # GitHub
+            gh-actions-lock
             zizmor
 
             # Spellchecking
