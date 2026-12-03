@@ -51,7 +51,6 @@ jobs:
         uses: $/.github/actions/setup
         with:
           shell: ci-checks
-          rust: "true"
 
       - name: Run checks
         run: ./scripts/checks.nu

@@ -65,7 +65,6 @@
 
       # nix build .#<name>
       packages = perSystemPkgs (pkgs: {
-        nix-zed-extensions = pkgs.nix-zed-extensions;
         zed-extension = pkgs.zed-extension;
         wasi-sdk = pkgs.wasi-sdk;
       });
@@ -86,21 +85,12 @@
 
             # Vale
             VALE_STYLES_PATH = "${pkgs.vale-styles}/share/vale/styles";
-
-            # Rust
-            RUST_SRC_PATH = "${pkgs.rustPlatform.rustLibSrc}";
           };
 
           buildInputs = with pkgs; [
             # Rust
             rustc
             cargo
-            clippy
-            rustfmt
-            rust-analyzer
-            cargo-deny
-            cargo-outdated
-            cargo-shear
 
             # WASM
             wasm-tools
@@ -153,7 +143,7 @@
         };
 
         # nix develop .#ci-checks
-        ci-checks = pkgs.mkShell {
+        ci-checks = pkgs.mkShellNoCC {
           name = "nix-zed-extensions-ci-checks-shell";
 
           env = {
@@ -162,14 +152,6 @@
           };
 
           buildInputs = with pkgs; [
-            # Rust
-            rustc
-            cargo
-            clippy
-            rustfmt
-            cargo-deny
-            cargo-shear
-
             # Git
             committed
 

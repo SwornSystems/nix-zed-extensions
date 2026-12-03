@@ -5,12 +5,6 @@
   "file_scan_exclusions": ["**/.direnv", "**/.git"],
 
   "languages": {
-    "Rust": {
-      "language_servers": ["rust-analyzer"],
-      "format_on_save": "on",
-      "formatter": "language_server"
-    },
-
     "Markdown": {
       "language_servers": ["vale", "typos"],
       "soft_wrap": "none"
@@ -56,40 +50,6 @@
   },
 
   "lsp": {
-    "rust-analyzer": {
-      "binary": {
-        "path": "rust-analyzer"
-      },
-
-      "initialization_options": {
-        "cargo": {
-          "targetDir": true,
-          "features": "all"
-        },
-        "check": {
-          "command": "clippy"
-        },
-        "checkOnSave": true,
-        "hover": {
-          "memoryLayout": {
-            "enable": true,
-            "size": "decimal",
-            "alignment": "decimal",
-            "offset": "decimal",
-            "niches": true
-          }
-        },
-        "imports": {
-          "prefix": "crate",
-          "preferNoStd": true,
-          "granularity": {
-            "enforce": true,
-            "group": "module"
-          }
-        }
-      }
-    },
-
     "typos": {
       "binary": {
         "path": "typos-lsp"

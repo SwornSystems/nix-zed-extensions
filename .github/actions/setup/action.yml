@@ -4,8 +4,6 @@ description: Common setup steps
 inputs:
   shell:
     required: true
-  rust:
-    default: "false"
 
 runs:
   using: composite
@@ -28,7 +26,7 @@ runs:
     - name: Cache Nix
       uses: nix-community/cache-nix-action@v7.0.2 # zizmor: ignore[unpinned-uses]
       with:
-        primary-key: nix-${{ inputs.shell }}-${{ runner.environment }}-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('**/flake.lock', '**/*.nix') }}${{ inputs.shell == 'ci-sync' && format('-{0}', hashFiles('Cargo.toml', 'Cargo.lock', 'src/**')) || '' }}
+        primary-key: nix-${{ inputs.shell }}-${{ runner.environment }}-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('**/flake.lock', '**/*.nix') }}
         restore-prefixes-first-match: nix-${{ inputs.shell }}-${{ runner.environment }}-${{ runner.os }}-${{ runner.arch }}-
         gc-max-store-size: 1
 
@@ -84,17 +82,3 @@ runs:
           --print-build-logs \
           --out-link "${RUNNER_TEMP}/bash" \
           "nixpkgs#legacyPackages.${SYSTEM}.bashInteractive"
-
-    - name: Cache Rust
-      if: inputs.rust == 'true'
-      uses: actions/cache@v6.1.0 # zizmor: ignore[unpinned-uses]
-      with:
-        path: |
-          target
-          ~/.cargo/advisory-db
-          ~/.cargo/git/db
-          ~/.cargo/registry/cache
-          ~/.cargo/registry/index
-        key: rust-${{ github.job }}-${{ runner.environment }}-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('**/Cargo.lock', '**/flake.lock', '**/flake.nix', '**/.cargo/config.toml') }}
-        restore-keys: |
-          rust-${{ github.job }}-${{ runner.environment }}-${{ runner.os }}-${{ runner.arch }}-
