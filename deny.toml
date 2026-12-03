@@ -29,10 +29,6 @@ allow-wildcard-paths = true
 multiple-versions = "deny"
 wildcards = "deny"
 deny = []
-skip = [
-  { crate = "syn@2" },
-  { crate = "syn@3" },
-]
 
 # https://embarkstudios.github.io/cargo-deny/checks/bans/cfg.html#the-workspace-dependencies-field-optional
 [bans.workspace-dependencies]
@@ -56,7 +52,7 @@ build-script = "114f314a71b008f860a7f6564971c914206e7a1e2252e9fe7ff675d2f75220b3
 
 [[bans.build.bypass]]
 crate = "crossbeam-utils"
-build-script = "7a7f9e56ea7fb4f78c4e532b84b9d27be719d600e85eaeb3a2f4b79a4f0b419c"
+build-script = "79cc5363313f77ab76e2de4779e384c672a747fbcd4b96647a79286568714807"
 
 [[bans.build.bypass]]
 crate = "icu_normalizer_data"
@@ -68,7 +64,7 @@ build-script = "c2d446772e3d766a804963dbf36e51729f910920f91f4b68c0c199fe6ca0853e
 
 [[bans.build.bypass]]
 crate = "libc"
-build-script = "e47f4a6762799b6e69cefc7acdb3291df828010e4de20609f7378f9c94ea29e6"
+build-script = "e70593206df4d2a3138eab463567e0ae8f91c1bea565da4ab5370ea8986840ac"
 
 [[bans.build.bypass]]
 crate = "proc-macro2"
@@ -80,7 +76,7 @@ build-script = "cd6808c02e476b09a520105e2c6f6d325cccb1ecd542cbbcc836a0ae6f6fb0f1
 
 [[bans.build.bypass]]
 crate = "rustix"
-build-script = "74cb32e64aa6fe99c2496a425b016e22f4e43c438a8237966b8acae04a98eaf9"
+build-script = "f7609b919173e7121493266d0f89db724a1e47bb105ebd05397f869639603eec"
 
 [[bans.build.bypass]]
 crate = "serde"
