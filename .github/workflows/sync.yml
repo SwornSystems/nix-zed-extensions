@@ -16,7 +16,7 @@ permissions: {}
 jobs:
   sync:
     name: Sync
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-24.04-arm
     permissions:
       actions: write # dispatch
       contents: write # push
@@ -28,7 +28,7 @@ jobs:
           persist-credentials: true
 
       - name: Setup
-        uses: ./.github/actions/setup
+        uses: $/.github/actions/setup
 
       - name: Sync extensions
         run: ./scripts/sync.nu
