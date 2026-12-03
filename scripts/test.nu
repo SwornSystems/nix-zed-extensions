@@ -3,7 +3,7 @@
 
 # Build test extensions.
 def main [
-    nixpkgs: string = "github:NixOS/nixpkgs/nixos-26.05", # nixpkgs version to use.
+    nixpkgs: string = "github:NixOS/nixpkgs/nixos-26.11", # nixpkgs version to use.
 ]: nothing -> nothing {
     nix build ".#nix-zed-extensions" --quiet --inputs-from . --override-input nixpkgs $nixpkgs
 
