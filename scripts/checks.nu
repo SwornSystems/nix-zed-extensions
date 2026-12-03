@@ -13,6 +13,7 @@ def main []: nothing -> nothing {
 
     # GitHub
     zizmor --pedantic .github
+    gh-actions-lock --verify
 
     # Spellchecking
     typos
@@ -38,7 +39,7 @@ def main []: nothing -> nothing {
     # https://github.com/NixOS/nix/issues/4279
     nix flake check
     nixfmt --check --width=120 ...$nix
-    deadnix --fail .
+    deadnix --fail ...$nix
 
     # Rust
     cargo fmt --all --check
