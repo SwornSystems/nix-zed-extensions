@@ -7,7 +7,7 @@
 }:
 
 let
-  rust = rust-bin.stable.latest.default.override {
+  rust = rust-bin.stable.latest.minimal.override {
     targets = [ "wasm32-wasip2" ];
   };
 
