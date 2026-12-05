@@ -1,0 +1,19 @@
+{
+  "name": "zzz-nano-theme",
+  "version": "1.1.0",
+  "src": {
+    "url": "https://github.com/lizyoko9/zzz-nano-theme",
+    "rev": "3f6f3c171c7f2a8f8bee268e7e310deeba7443ad",
+    "date": "2026-12-04T06:18:10+08:00",
+    "path": "/nix/store/v4z0za4zfs2drp6cra1sjcb0scyiaq16-zzz-nano-theme-3f6f3c1",
+    "sha256": "1a756pd4dg5g8awx8hmn54yd2jfh4ydnjna17v7ymlp2n6s7g46w",
+    "hash": "sha256-3JB3tLHi0urPPkFZaZsn0EnRPCm2QtS5Qq+8Rto15ag=",
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "deepClone": false,
+    "leaveDotGit": false
+  },
+  "extensionRoot": "zed",
+  "grammars": [],
+  "kind": "plain"
+}

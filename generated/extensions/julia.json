@@ -1,13 +1,13 @@
 {
   "name": "julia",
-  "version": "0.2.8",
+  "version": "0.2.9",
   "src": {
     "url": "https://github.com/JuliaEditorSupport/zed-julia",
-    "rev": "3cad44202aa10226570497c624adcf1f60662dd9",
-    "date": "2026-11-04T13:48:09+09:00",
-    "path": "/nix/store/fw3p34kdn4fdya37n0rk22sig1axy3q1-zed-julia-3cad442",
-    "sha256": "1s48609kcn61y90mziraml4b8w8msl78k12aawhl938m4i6f9qq3",
-    "hash": "sha256-A+PkTCQVjUQhV0qEiQ7VFXG0CK0qx19B8sFYNhMwiOg=",
+    "rev": "88f8516d5572a018b71d0e19553005f2121f604e",
+    "date": "2026-11-14T17:17:37+09:00",
+    "path": "/nix/store/2xvr281z6qgj4w0ffn710x0pb2l30v1c-zed-julia-88f8516",
+    "sha256": "10qq3qjc2p00bpixz13g5w2i33v2bcs04rwxyalh7q2qwmg7rg1g",
+    "hash": "sha256-L7x8XuVY4AOp8p1nAjRbYo8RBS9vhN/jXQBcwSQeGIM=",
     "fetchLFS": false,
     "fetchSubmodules": false,
     "deepClone": false,
@@ -19,5 +19,5 @@
   ],
   "kind": "rust",
   "cargoRoot": null,
-  "cargoHash": "sha256-3ZWqGqqmzaHCk1fB1g9tfpLlk7kT9blYDgLP+1wdu3k="
+  "cargoHash": "sha256-XSHDqyyOXC3P4dh+xa1ZI03uFGqHatrcZFiQ2Row0Kg="
 }

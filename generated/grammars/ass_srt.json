@@ -1,0 +1,18 @@
+{
+  "id": "ass_srt",
+  "name": "srt",
+  "version": "e552046c3a5c3cbfa42deb496a3471af885767c6",
+  "src": {
+    "url": "https://github.com/notpeter/tree-sitter-srt",
+    "rev": "e552046c3a5c3cbfa42deb496a3471af885767c6",
+    "date": "2026-12-02T16:56:40-05:00",
+    "path": "/nix/store/5a51pgjp167kwizq6c6bip6qa91f4dr8-tree-sitter-srt-e552046",
+    "sha256": "1sm2gsw9qin4n1342xzad9yzq44zhrwlfbiqkkn2g1rppd1xb71d",
+    "hash": "sha256-LZzVQ7s3hyfsnDguR3mGnxD8fWrqd0FGsMRGnLh+ouo=",
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "deepClone": false,
+    "leaveDotGit": false
+  },
+  "grammarRoot": null
+}

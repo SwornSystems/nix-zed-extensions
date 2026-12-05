@@ -1,13 +1,13 @@
 {
   "name": "unocss",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "src": {
     "url": "https://github.com/bajrangCoder/zed-unocss",
-    "rev": "62026ba19b214ee153b8cf5e11f2c3038cac152e",
-    "date": "2026-02-25T15:34:26+05:30",
-    "path": "/nix/store/d4y53m51ad0i4rjs4cs6s2f20h549gw5-zed-unocss-62026ba",
-    "sha256": "0nqic82gbcs4nm6acyad1w9valslivz2knidp76xa95n16kmijnw",
-    "hash": "sha256-3MpYpwm2JNXNuS3aKf6OVFO1Ew9NeaZMtUSz9QRiEVs=",
+    "rev": "daf24b3361b715a779616f8e65bafcf3c5fcce9b",
+    "date": "2026-12-04T09:49:22+05:30",
+    "path": "/nix/store/a8d52crw80m4vcxgrziwyw8fkq84wr1h-zed-unocss-daf24b3",
+    "sha256": "0fpymsx5r6v7mvya1hd8hrhr5x1fli03432aynp9fg531zizdvjc",
+    "hash": "sha256-TO724w+jPJeu9UoMMkCkLvSSYYaowaD8rmebXLqu/jo=",
     "fetchLFS": false,
     "fetchSubmodules": false,
     "deepClone": false,
@@ -17,5 +17,5 @@
   "grammars": [],
   "kind": "rust",
   "cargoRoot": null,
-  "cargoHash": "sha256-1q/gOetNXKpWQ7r0bDPEneFt0ItWPfIJEGZx5XWx7ls="
+  "cargoHash": "sha256-bHkkX0e6Oyjq9OzFiq5gH1ril8rI1Ole4a8gWI52hpI="
 }

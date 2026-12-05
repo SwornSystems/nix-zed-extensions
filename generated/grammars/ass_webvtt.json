@@ -1,0 +1,18 @@
+{
+  "id": "ass_webvtt",
+  "name": "webvtt",
+  "version": "984851ba64b262847152f904adeaa3f0862922ff",
+  "src": {
+    "url": "https://github.com/notpeter/tree-sitter-webvtt",
+    "rev": "984851ba64b262847152f904adeaa3f0862922ff",
+    "date": "2026-12-02T13:40:03-05:00",
+    "path": "/nix/store/wlk5myg39fwjk59m3j59gmkhgv68isxh-tree-sitter-webvtt-984851b",
+    "sha256": "0jcjpq53myz9ksssv884p422kfhw7caj33zx41fj1xify1gxbyl1",
+    "hash": "sha256-gfrVX/Au9iBdIP2PIRU7HLopBLkEoa21nun7Ogq+kkk=",
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "deepClone": false,
+    "leaveDotGit": false
+  },
+  "grammarRoot": null
+}

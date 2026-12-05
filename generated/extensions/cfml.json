@@ -1,13 +1,13 @@
 {
   "name": "cfml",
-  "version": "0.2.35",
+  "version": "0.2.37",
   "src": {
     "url": "https://github.com/cfmleditor/zed-cfml",
-    "rev": "89346a85c345930d6626f0f00a906c3132a8210e",
-    "date": "2026-10-13T11:24:06+10:00",
-    "path": "/nix/store/yajr6ldkhqqfc2wwfjz6pn13nn46fsdj-zed-cfml-89346a8",
-    "sha256": "0sxcb5d161rbwik92a5nijnskhkarl7mzig9hwaszqvjhmdlkqpm",
-    "hash": "sha256-9eJJW4Vy468Vh+nFXw/NasKprYy2KJFm5CsHE1pZrGs=",
+    "rev": "3779f3259bbfe645fbbb94f9f5bf01e9bc8569db",
+    "date": "2026-12-03T19:52:31+10:00",
+    "path": "/nix/store/q05fp1lvhii4hfhdnb46pmy1dbkqvxdd-zed-cfml-3779f32",
+    "sha256": "1x280cmjvj9h1d9wm907w2mklzqhr1f9p5msjz45828hddpr0rqr",
+    "hash": "sha256-GWeQb2sQCVTIl7qWm1zIEH86q+AHpMpTCzDJLSsDSPQ=",
     "fetchLFS": false,
     "fetchSubmodules": false,
     "deepClone": false,
@@ -21,5 +21,5 @@
   ],
   "kind": "rust",
   "cargoRoot": null,
-  "cargoHash": "sha256-18n5YePCy6P4Ob3OBi+PUX6uHlRKNJAQ2rXI6fbKN0Q="
+  "cargoHash": "sha256-AaIDdZ/EeGE8o5uLq2OU8jF/wAwx8gLLZavOoseu7pM="
 }

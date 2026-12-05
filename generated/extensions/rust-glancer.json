@@ -1,13 +1,13 @@
 {
   "name": "rust-glancer",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "src": {
     "url": "https://github.com/rust-glancer/rust-glancer",
-    "rev": "3c36614b2b6f67e62ed167d90670ca03518b8f5d",
-    "date": "2026-10-21T15:57:58+04:00",
-    "path": "/nix/store/2icnhycx0byzvq17v8cp5i850h8cdibj-rust-glancer-3c36614",
-    "sha256": "1cacxvjg4shf2j4pbrd67dp4ir2fyg842pkqv2vkpq0jcs1v0ja6",
-    "hash": "sha256-Rkmwg2YS4Du32HheQdDzTuRIbjum5XWJFA5q8uTuTLE=",
+    "rev": "8d01b0d21fac3ee0c92ad12607af182ac0a74415",
+    "date": "2026-11-23T21:56:45+04:00",
+    "path": "/nix/store/f8mz9ka9wyyzc06v2w7bwqy7scplk47m-rust-glancer-8d01b0d",
+    "sha256": "1kbbnzrj4aiqrc49labsvlzai60c7vlhxj0fw5f5lv1nmxagwypi",
+    "hash": "sha256-8Xr+VK82bFpc4Q7IDuk+DJioPt16KZoIyzgqIvO3a80=",
     "fetchLFS": false,
     "fetchSubmodules": false,
     "deepClone": false,
@@ -17,5 +17,5 @@
   "grammars": [],
   "kind": "rust",
   "cargoRoot": null,
-  "cargoHash": "sha256-DhleQDl7IAnyhNkIfqbZSdKHEY7SVH8xzkYOKsgCbT8="
+  "cargoHash": "sha256-fe9zNl2F+6/CNH7jDlEtmMTLajmwojsoZOcbGI3hIMw="
 }

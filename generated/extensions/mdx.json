@@ -1,13 +1,13 @@
 {
   "name": "mdx",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "src": {
     "url": "https://github.com/srazzak/zed-mdx",
-    "rev": "1e4be2ac8bb418f27fd258fbf4d9f05456f116da",
-    "date": "2026-05-09T22:18:46-04:00",
-    "path": "/nix/store/hfp7h35hq5p7rvfbyy5dsh8ppawiv4ax-zed-mdx-1e4be2a",
-    "sha256": "1rrfj2p9wyvinpv1f8g63189mkd44rmayd98prx2yn42njypghki",
-    "hash": "sha256-ccJ3vbSCWC96vig1r2ompM2aUBjmIRf2tXF7nq6QLuc=",
+    "rev": "217fd8d0d75e7db4f6597832a4b31546b23a2ab8",
+    "date": "2026-11-30T23:06:44-05:00",
+    "path": "/nix/store/f47fr83ffr1xcg4xfqg5mnhryj789k43-zed-mdx-217fd8d",
+    "sha256": "01v55nqjxhj35hjj0whib76kr56yw63pqlsvsz06i211ph08yir7",
+    "hash": "sha256-J0ePALwhiGjA11tTfIfh3pQ8zVkRciAlLEPCLrEtZQc=",
     "fetchLFS": false,
     "fetchSubmodules": false,
     "deepClone": false,
@@ -19,5 +19,5 @@
   ],
   "kind": "rust",
   "cargoRoot": null,
-  "cargoHash": "sha256-hea2GLQ04nBfmUEg1accjsWmZmMYllV3h8Kz3qlhZVY="
+  "cargoHash": "sha256-G/PDSeYTi79fChyZEDJ18IsqMAK8m1CZg/Vx2ijPAe4="
 }

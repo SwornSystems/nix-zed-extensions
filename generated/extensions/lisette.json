@@ -1,13 +1,13 @@
 {
   "name": "lisette",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "src": {
     "url": "https://github.com/ivov/lisette",
-    "rev": "d250222bfa94362d518db9ae48649f4eac503732",
-    "date": "2026-08-29T14:42:40+02:00",
-    "path": "/nix/store/znvakfqfaq65k6186sa8hv01ivra9k4n-lisette-d250222",
-    "sha256": "0fkkhjzw4p78jr98rcp7cvfh7sv9rzq91fikmhh42rcjzvz9kgx2",
-    "hash": "sha256-or+Z/v6SZUEgrDO6kPDPaesD3WbnsoxSluhcwr+Eczo=",
+    "rev": "5c8f862eeb2923343fc0cd2d970aafba6e163ee0",
+    "date": "2026-11-30T23:46:54+01:00",
+    "path": "/nix/store/14lqpqrxi1hxqv376hn6bmrh5a1fwafh-lisette-5c8f862",
+    "sha256": "13rnk19vvlnm3krzh9cidcczk8rb8699yzdii6sd07d8sl45k8qn",
+    "hash": "sha256-FqNZCNWoHdC0ibF9n5JBK6P5GWuRJfjzHNXSvVOYNo8=",
     "fetchLFS": false,
     "fetchSubmodules": false,
     "deepClone": false,
@@ -19,5 +19,5 @@
   ],
   "kind": "rust",
   "cargoRoot": "editors/zed",
-  "cargoHash": "sha256-Dj9i/EHY7TTTUbUkYkoQCLaGD7nLb9RyGB4DDcJyZnw="
+  "cargoHash": "sha256-cDZe/JDeGdp2uBApMD1eIyvtxOkEgh2zqqFJwHrzAfo="
 }
